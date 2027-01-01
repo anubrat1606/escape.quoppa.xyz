@@ -2,6 +2,7 @@ Deadline Night, by Anubrat Das
 
 Made with the help of an AI tool: Claude (Anthropic) drew the SVG art and drafted the story and puzzles.
 All of it is released under CC0:
+  assets/images/canteen.svg
   assets/images/corridor-open.svg
   assets/images/corridor.svg
   assets/images/cover.svg
